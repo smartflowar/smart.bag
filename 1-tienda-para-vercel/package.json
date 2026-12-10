@@ -1,0 +1,9 @@
+{
+  "name": "smartbag-tienda",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Tienda Smartbag con Checkout Pro de Mercado Pago",
+  "engines": {
+    "node": ">=18"
+  }
+}

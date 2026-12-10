@@ -1,0 +1,15 @@
+﻿SMARTBAG - archivos vigentes (10/12/2026)
+
+1-tienda-para-vercel
+  La tienda completa para subir a Vercel (por GitHub o con Vercel CLI).
+  Incluye la pagina (con las fotos adentro) y el servidor de Mercado Pago (carpetas api y lib).
+  Instrucciones en LEEME.md. El Access Token va SOLO en Vercel, nunca en estos archivos.
+
+2-pagina-lista
+  La pagina sola, con las fotos adentro. Sirve para subirla a cualquier hosting
+  (por ejemplo arrastrando esta carpeta a app.netlify.com/drop).
+  Los pedidos por email (FormSubmit) funcionan cuando esta publicada en un sitio web.
+
+3-editable
+  La version para editar: index.html + carpeta img con las 3 fotos.
+  Si cambias algo aca, hay que volver a generar la version con las fotos adentro.
